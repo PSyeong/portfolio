@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="박서영 — 프론트엔드 개발자 포트폴리오">
+  <title>박서영 | Portfolio</title>
+
+  <!-- Pretendard 폰트 -->
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+  <!-- Font Awesome 아이콘 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- 스타일시트 연결 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 상단 고정 내비게이션 ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__logo">박서영</a>
+
+      <nav class="nav__links" aria-label="주요 섹션">
+        <a href="#about" class="nav__link">소개</a>
+        <a href="#education" class="nav__link">학력</a>
+        <a href="#experience" class="nav__link">경력</a>
+        <a href="#skills" class="nav__link">역량</a>
+        <a href="#contact" class="nav__link">연락</a>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="다크모드 전환">
+        <i class="fa-solid fa-sun theme-toggle__icon theme-toggle__icon--light"></i>
+        <i class="fa-solid fa-moon theme-toggle__icon theme-toggle__icon--dark"></i>
+      </button>
+
+      <!-- 모바일 메뉴 토글 -->
+      <button class="nav__menu-btn" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 히어로 섹션 ===== -->
+    <section class="hero" id="hero">
+      <p class="hero__bg-text" aria-hidden="true">Curiosity Meets Code</p>
+      <div class="hero__content container reveal">
+        <h1 class="hero__name">박서영</h1>
+        <p class="hero__headline">프론트엔드 개발자, 문제 해결을 사랑하는 탐구자</p>
+        <p class="hero__desc">
+          성균관대학교 소프트웨어학과 재학 중이며, LLM 기반 PLM 웹서비스 개선 프로젝트를 통해 사용자 중심 기능에 집중했습니다.
+          에이아이씨랩에서 인턴으로 리서치와 QA 업무를 담당하며, 높은 학습 능력과 협업 역량을 검증받았습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== About 섹션 ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">About</span>
+          <h2 class="section__title">소개</h2>
+        </div>
+
+        <div class="about-card card reveal">
+          <p>
+            박서영은 끊임없이 새로운 기술을 탐구하고, 사용자를 위한 의미 있는 코드를 쓰는 데 즐거움을 느끼는 프론트엔드 개발자입니다.
+            대학에서 소프트웨어학을 전공하며 전공 수업뿐 아니라 스스로 진행한 LLM 기반 PLM 웹서비스 개선 프로젝트를 통해 실무 감각을 쌓았습니다.
+            에이아이씨랩 인턴십에서는 리서치와 QA를 담당하며, 복잡한 요구사항을 명확히 파악하고 품질을 높이는 과정을 경험했습니다.
+          </p>
+          <p>
+            앞으로는 AI와 사용자 경험을 결합한 서비스에 깊이 관여하고, 기술적 기반을 탄탄히 다져 성장하고자 합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education 타임라인 섹션 ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Education</span>
+          <h2 class="section__title">학력</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <!-- 고등학교 -->
+          <article class="timeline__item">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__badge">2019.03.04 – 2022.02.10</span>
+              <h3 class="timeline__org">포항제철고등학교 (경북), 자율형 사립</h3>
+              <ul class="timeline__list">
+                <li>주요 학습 내용: 컴퓨터·통신 기초, 프로젝트 기반 학습 경험</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 대학교 -->
+          <article class="timeline__item">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__badge">2022.02.21 – 현재 재학 중 (7학기)</span>
+              <h3 class="timeline__org">성균관대학교, 경기, 소프트웨어학과 (주간) – 공학계열(컴퓨터·통신)</h3>
+              <ul class="timeline__list">
+                <li>전공 평균 학점: 3.81 / 4.5 (전공 3.86)</li>
+                <li>현재 4학년 1학기, 2027년 2월 학부 졸업 예정</li>
+                <li>주요 과목: 프로그래밍 기초, 데이터 구조, 알고리즘, 웹 프론트엔드, AI 입문</li>
+                <li>마이크로디그리: 미래차 부트캠프(SDV) 신청 예정 (현재는 미신청)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experiences 카드 그리드 섹션 ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Experience</span>
+          <h2 class="section__title">경력 &amp; 프로젝트</h2>
+        </div>
+
+        <div class="experience-grid">
+          <!-- 프로젝트 카드 -->
+          <article class="experience-card card reveal">
+            <h3 class="experience-card__title">LLM 기반 PLM 웹서비스 기능 개선</h3>
+            <p class="experience-card__meta">
+              <span>2024.05 – 2024.12</span>
+              <span class="experience-card__divider">·</span>
+              <span>씨와이 (CY)</span>
+            </p>
+            <ul class="experience-card__list">
+              <li>사용자 피드백 기반 UI/UX 개선으로 전환율 18% 상승</li>
+              <li>RESTful API와 프론트엔드 연동을 통한 데이터 동기화 오류 0% 달성</li>
+            </ul>
+            <div class="tag-group">
+              <span class="tag">LLM</span>
+              <span class="tag">프론트엔드</span>
+              <span class="tag">UX</span>
+              <span class="tag">RESTful</span>
+              <span class="tag">데이터동기화</span>
+            </div>
+          </article>
+
+          <!-- 인턴십 카드 -->
+          <article class="experience-card card reveal">
+            <h3 class="experience-card__title">에이아이씨랩 인턴 (개발팀)</h3>
+            <p class="experience-card__meta">
+              <span>2025.09.01 – 2025.11.30</span>
+              <span class="experience-card__divider">·</span>
+              <span>에이아이씨랩</span>
+            </p>
+            <ul class="experience-card__list">
+              <li>요구사항 수집·분석을 통한 QA 테스트 케이스 설계</li>
+              <li>자동화된 테스트 스크립트 도입으로 버그 탐지 시간 30% 단축</li>
+            </ul>
+            <div class="tag-group">
+              <span class="tag">리서치</span>
+              <span class="tag">QA</span>
+              <span class="tag">자동화</span>
+              <span class="tag">협업</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills 섹션 ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Skills</span>
+          <h2 class="section__title">역량</h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skills-category">
+            <h3 class="skills-category__title">프로그래밍</h3>
+            <div class="tag-group">
+              <span class="tag">C/C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">Java</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3 class="skills-category__title">프론트엔드</h3>
+            <div class="tag-group">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3 class="skills-category__title">품질·리서치</h3>
+            <div class="tag-group">
+              <span class="tag">QA</span>
+              <span class="tag">테스트 자동화</span>
+              <span class="tag">요구사항 분석</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3 class="skills-category__title">언어</h3>
+            <div class="tag-group">
+              <span class="tag">TOEIC 935</span>
+              <span class="tag">영어 커뮤니케이션</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3 class="skills-category__title">도구·프레임워크</h3>
+            <div class="tag-group">
+              <span class="tag">Git</span>
+              <span class="tag">Docker</span>
+              <span class="tag">REST API</span>
+              <span class="tag">React (학습 중)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact & 푸터 ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Contact</span>
+          <h2 class="section__title">연락</h2>
+        </div>
+
+        <blockquote class="contact-quote reveal">
+          당신의 아이디어를 실현하고 싶다면 언제든 연락 주세요.
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">&copy; 2026 박서영. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== 챗봇 위젯 ===== -->
+  <div class="chatbot" id="chatbot">
+    <!-- 채팅 열기/닫기 토글 버튼 -->
+    <button class="chatbot__toggle" id="chatToggle" aria-label="채팅 열기" aria-expanded="false">
+      <i class="fa-solid fa-comment-dots chatbot__toggle-icon chatbot__toggle-icon--open"></i>
+      <i class="fa-solid fa-xmark chatbot__toggle-icon chatbot__toggle-icon--close"></i>
+    </button>
+
+    <!-- 채팅 패널 -->
+    <div class="chatbot__panel" id="chatPanel" hidden>
+      <div class="chatbot__header">
+        <div class="chatbot__header-info">
+          <span class="chatbot__status"></span>
+          <h3 class="chatbot__title">박서영 AI 비서</h3>
+        </div>
+        <p class="chatbot__subtitle">궁금한 점을 편하게 물어보세요</p>
+      </div>
+
+      <!-- 메시지 영역 -->
+      <div class="chatbot__messages" id="chatMessages" role="log" aria-live="polite">
+        <div class="chatbot__message chatbot__message--bot">
+          <p>안녕하세요! 박서영에 대해 궁금한 점을 물어보세요.</p>
+        </div>
+      </div>
+
+      <!-- 로딩 표시 -->
+      <div class="chatbot__loading" id="chatLoading" hidden aria-label="응답 생성 중">
+        <span class="chatbot__loading-dot"></span>
+        <span class="chatbot__loading-dot"></span>
+        <span class="chatbot__loading-dot"></span>
+      </div>
+
+      <!-- 입력 영역 -->
+      <form class="chatbot__form" id="chatForm">
+        <input
+          type="text"
+          class="chatbot__input"
+          id="chatInput"
+          placeholder="메시지를 입력하세요..."
+          autocomplete="off"
+          maxlength="500"
+        >
+        <button type="submit" class="chatbot__send" id="chatSend" aria-label="전송">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 스크립트 연결 -->
+  <script src="script.js"></script>
+</body>
+</html>
